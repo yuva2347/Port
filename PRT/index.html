@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>YUVARAJ L | Portfolio</title>
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'DM Sans', sans-serif;
+    }
+
+    body {
+      background: linear-gradient(120deg, #e0f2fe, #fdf2f8);
+      min-height: 100vh;
+      display: flex;
+    }
+
+    /* ===== SIDEBAR ===== */
+    .sidebar {
+      width: 280px;
+      background: rgba(255, 255, 255, 0.55);
+      backdrop-filter: blur(12px);
+      padding: 40px 25px;
+      border-right: 1px solid rgba(0,0,0,0.08);
+    }
+
+    .profile {
+      text-align: center;
+      margin-bottom: 40px;
+    }
+
+    .profile img {
+      width: 120px;
+      height: 120px;
+      border-radius: 18px;
+      object-fit: cover;
+      border: 3px solid #38bdf8;
+      margin-bottom: 15px;
+    }
+
+    .profile h1 {
+      font-size: 22px;
+      font-weight: 700;
+      color: #0f172a;
+    }
+
+    .profile p {
+      font-size: 14px;
+      color: #475569;
+    }
+
+    /* ===== MAIN ===== */
+    .main {
+      flex: 1;
+      padding: 50px;
+    }
+
+    .card {
+      background: rgba(255,255,255,0.65);
+      backdrop-filter: blur(14px);
+      border-radius: 20px;
+      padding: 35px;
+      margin-bottom: 35px;
+      box-shadow: 0 20px 40px rgba(0,0,0,0.08);
+    }
+
+    .card h2 {
+      font-size: 24px;
+      margin-bottom: 20px;
+      color: #1e293b;
+      position: relative;
+    }
+
+    .card h2::after {
+      content: '';
+      width: 50px;
+      height: 4px;
+      background: linear-gradient(to right, #38bdf8, #ec4899);
+      position: absolute;
+      bottom: -8px;
+      left: 0;
+      border-radius: 10px;
+    }
+
+    /* ===== ABOUT ===== */
+    .about p {
+      font-size: 16px;
+      color: #334155;
+      line-height: 1.8;
+    }
+
+    /* ===== COURSES ===== */
+    .courses li {
+      list-style: none;
+      padding: 12px 0;
+      border-bottom: 1px dashed #cbd5f5;
+      font-weight: 500;
+    }
+
+    /* ===== SKILLS ===== */
+    .skills {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+      gap: 15px;
+    }
+
+    .skill {
+      padding: 14px;
+      text-align: center;
+      background: linear-gradient(135deg, #38bdf8, #6366f1);
+      color: white;
+      border-radius: 14px;
+      font-weight: 600;
+    }
+
+    /* ===== LINKS ===== */
+    .links a {
+      display: inline-block;
+      padding: 12px 22px;
+      margin-right: 15px;
+      border-radius: 30px;
+      text-decoration: none;
+      color: white;
+      background: linear-gradient(135deg, #0ea5e9, #ec4899);
+      font-weight: 600;
+      transition: transform 0.3s ease;
+    }
+
+    .links a:hover {
+      transform: translateY(-4px);
+    }
+
+    /* ===== RESPONSIVE ===== */
+    @media (max-width: 900px) {
+      body {
+        flex-direction: column;
+      }
+
+      .sidebar {
+        width: 100%;
+        border-right: none;
+        border-bottom: 1px solid rgba(0,0,0,0.08);
+      }
+
+      .main {
+        padding: 30px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- SIDEBAR -->
+  <aside class="sidebar">
+    <div class="profile">
+      <img src="yuva.jpeg"" alt="yuvaraj" >
+      <h1> YUVARAJ L</h1>
+      <p>Front-End Developer</p>
+    </div>
+  </aside>
+
+  <!-- MAIN CONTENT -->
+  <main class="main">
+
+    <section class="card about">
+      <h2>About Me</h2>
+      <p>
+        I am a passionate Front-End Developer and a second-year Computer Science and Engineering student at
+        St. Joseph’s College of Engineering. I enjoy designing intuitive and visually appealing web interfaces
+        using modern technologies.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>Courses & Certifications</h2>
+      <ul class="courses">
+        <li>Front-End Web Developer Certification</li>
+        <li>HTML5 & CSS3</li>
+        <li>JavaScript</li>
+        <li>Python Programming Fundamentals</li>
+        <li>Object Oriented Programming (Python)</li>
+        <li>Java Programming Fundamentals</li>
+        <li>Networking & Web Technology</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>Skills</h2>
+      <div class="skills">
+        <div class="skill">HTML5</div>
+        <div class="skill">CSS3</div>
+        <div class="skill">JavaScript</div>
+        <div class="skill">React</div>
+        <div class="skill">Git</div>
+        <div class="skill">GitHub</div>
+        <div class="skill">Fundamentals of Java </div>
+        <div class="skill">Python</div>
+        <div class="skill">C Program</div>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Online Profiles</h2>
+      <div class="links">
+        <a href="https://github.com/yuva2347" target="_blank">GitHub</a>
+        <a href="https://www.linkedin.com/in/yuvaraj-loganathan-731992330?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" target="_blank">LinkedIn</a>
+      </div>
+    </section>
+
+  </main>
+
+</body>
+</html>
+
